@@ -6,6 +6,7 @@
 
 - When hosts fail to import, the message says why instead of only how many
 - Importing a file exported without credentials keeps every host that signs in with a password or key (needs Termix 26.12.1)
+- The JSON and SSH config import views have a Cancel button to go back without picking a file
 
 ## 1.3.0
 

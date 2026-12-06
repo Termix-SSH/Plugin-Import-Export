@@ -108,4 +108,11 @@ describe("FileImportView", () => {
     expect(onImported).toHaveBeenCalled();
     expect(toast.error).not.toHaveBeenCalled();
   });
+
+  it("has a Cancel button that closes the view", () => {
+    const { onClose, api } = setup({});
+    fireEvent.click(screen.getByRole("button", { name: "fileImport.cancel" }));
+    expect(onClose).toHaveBeenCalled();
+    expect(api.post).not.toHaveBeenCalled();
+  });
 });

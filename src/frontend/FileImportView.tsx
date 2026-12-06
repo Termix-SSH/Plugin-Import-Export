@@ -177,6 +177,9 @@ export function FileImportView({
                 {t("hosts.downloadSample")}
               </Button>
             )}
+            <Button size="sm" variant="ghost" disabled={busy} onClick={onClose}>
+              {t("fileImport.cancel")}
+            </Button>
           </div>
           <input
             ref={input}
