@@ -47,7 +47,7 @@
   },
   "dependencies": {
     "@xmldom/xmldom": "^0.9.12",
-    "lucide-react": "^1.94.0"
+    "lucide-react": "^1.96.0"
   },
   "overrides": {
     "glob@12": "^14.0.4",
